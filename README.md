@@ -24,12 +24,34 @@ La idea es tener una app simple para poder contenerizarla con Docker y subirla a
 
 Desde la carpeta del proyecto (`final-ingenieria-gonzalo-celan`):
 
-```bash
+~~~bash
 docker build -t final-ingenieria-gonzalo-celan .
+~~~
 
 ---
 
 ## Cómo ejecutar el contenedor
 
-```bash
+~~~bash
 docker run -d -p 8080:80 --name final-ingenieria final-ingenieria-gonzalo-celan
+~~~
+
+Luego, abrir en el navegador:
+
+- http://localhost:8080
+
+---
+
+## Cómo detener y eliminar el contenedor
+
+Para detener el contenedor:
+
+~~~bash
+docker stop final-ingenieria
+~~~
+
+Para eliminarlo:
+
+~~~bash
+docker rm final-ingenieria
+~~~
